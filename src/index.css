@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+@theme {
+  --color-primary: #f97316;
+  --color-primary-light: #fb923c;
+  --color-primary-dark: #ea580c;
+
+  --color-secondary: #0b0d10;
+  --color-secondary-light: #171a1f;
+
+  --color-body: #eff1f3;
+  --color-ink: #3f4757;
+  --color-ink-dark: #161b23;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background-color: var(--color-body);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+:root {
+  color-scheme: light;
+}
+.dark {
+  color-scheme: dark;
+}
+.dark body {
+  background-color: var(--color-secondary);
+  color: #d3d6db;
+}
+.dark body,
+.dark nav,
+.dark form {
+  color-scheme: dark;
+}
+
+
+section[id],
+footer[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+/* ------------------------------------------------------------------
+   Reusable gradient utilities (necessary custom classes)
+------------------------------------------------------------------- */
+.bg-gradient-brand {
+  background-image: linear-gradient(
+    135deg,
+    var(--color-primary) 0%,
+    var(--color-primary-light) 50%,
+    var(--color-primary) 100%
+  );
+}
+.bg-gradient-dark {
+  background-image: linear-gradient(
+    160deg,
+    var(--color-secondary) 0%,
+    var(--color-secondary-light) 55%,
+    var(--color-secondary) 100%
+  );
+}
+.bg-gradient-hero {
+  background-image: linear-gradient(
+    120deg,
+    var(--color-secondary) 0%,
+    var(--color-secondary-light) 45%,
+    #262a30 100%
+  );
+}
+.text-gradient {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-primary) 0%,
+    var(--color-primary-light) 50%,
+    var(--color-primary) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+.animate-float-slow {
+  animation: float 7s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.5);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 14px rgba(249, 115, 22, 0);
+  }
+}
+.animate-pulse-glow {
+  animation: pulse-glow 2.4s ease-in-out infinite;
+}
+
+@media (pointer: fine) {
+  * {
+    cursor: none !important;
+  }
+}
+
+/* --- Custom cursor: trailing ring + center dot (with hover effect) --- */
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  z-index: 99999;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.2s ease;
+}
+
+.custom-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--color-primary);
+  z-index: 99998;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: width 0.25s ease, height 0.25s ease, background-color 0.2s ease,
+    border-color 0.2s ease, opacity 0.2s ease;
+}
+
+/* Hover effect: ring grows + fills slightly on interactive elements */
+.custom-cursor-ring.is-active {
+  width: 56px;
+  height: 56px;
+  background: rgba(249, 115, 22, 0.18);
+  border-color: var(--color-primary);
+  backdrop-filter: blur(2px);
+}
+
+.custom-cursor-ring.is-labeled {
+  width: 72px;
+  height: 72px;
+  background: var(--color-primary);
+  border-color: var(--color-primary-light);
+}
+
+.custom-cursor-ring.is-clicked {
+  transform: translate(-50%, -50%) scale(0.85);
+}
+
+.custom-cursor-ring.is-hidden,
+.custom-cursor-dot.is-hidden {
+  opacity: 0;
+}
+
+
