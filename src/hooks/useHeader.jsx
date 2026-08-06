@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { scrollToHash } from "../../utils/scroll.js";
-import { navLinks } from "../data/data.js";
+import { navLinks } from "../data/data";
+import { scrollToHash } from "../utils/scroll";
 
 export default function useHeader() {
   const [open, setOpen] = useState(false);
