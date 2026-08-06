@@ -1,6 +1,6 @@
 import { useEffect } from "react";
-import Navbar from "./components/layout/Navbar.jsx";
 import Footer from "./components/layout/Footer.jsx";
+import Navbar from './components/layout/Header/Navbar.jsx'
 import CustomCursor from "./components/common/CustomCursor.jsx";
 import ScrollProgress from "./components/common/ScrollProgress.jsx";
 import Hero from "./components/sections/Hero.jsx";
@@ -15,9 +15,6 @@ import Contact from "./components/sections/Contact.jsx";
 import { scrollToHash } from "./utils/scroll.js";
 
 export default function App() {
-  // Global handler: every in-page hash link scrolls slowly with the custom
-  // animator. Anchors already handled by components (Navbar/Button) call
-  // preventDefault first, so they're skipped here to avoid double-scrolling.
   useEffect(() => {
     const handleClick = (e) => {
       if (e.defaultPrevented) return;

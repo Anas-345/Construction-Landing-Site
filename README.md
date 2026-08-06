@@ -6,7 +6,7 @@ A high-performance, modern, and fully responsive landing page for **BuildRight C
 
 ## 🌐 Live Demo
 
-🔗 **[Click Here to Visit Live Site](https://YOUR_LIVE_SITE_URL_HERE)** *(Replace this URL with your live deployed link)*
+🔗 **[Click Here to Visit Live Site](https://YOUR_LIVE_SITE_URL_HERE)** _(Replace this URL with your live deployed link)_
 
 > **Note:** Update the link above with your live deployment URL after hosting on Vercel, Netlify, or your custom domain.
 
@@ -72,11 +72,13 @@ Ensure you have [Node.js](https://nodejs.org/) (v18.0.0 or higher) installed on 
 ### Installation
 
 1. **Clone or navigate to the project directory**:
+
    ```bash
    cd Landing-Site
    ```
 
 2. **Install dependencies**:
+
    ```bash
    npm install
    ```
@@ -114,7 +116,3 @@ npm run preview
 5. Paste your live deployment URL into the **[Live Demo](#-live-demo)** section of this README!
 
 ---
-
-## 📝 License
-
-This project is licensed under the MIT License — feel free to customize and adapt it for your own construction or business landing pages.
