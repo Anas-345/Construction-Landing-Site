@@ -6,9 +6,7 @@ A high-performance, modern, and fully responsive landing page for **BuildRight C
 
 ## 🌐 Live Demo
 
-🔗 **[Click Here to Visit Live Site](https://YOUR_LIVE_SITE_URL_HERE)** _(Replace this URL with your live deployed link)_
-
-> **Note:** Update the link above with your live deployment URL after hosting on Vercel, Netlify, or your custom domain.
+🔗 **[Click Here to Visit Live Site](https://construction-landing-site-e8gq.vercel.app/)**
 
 ---
 
