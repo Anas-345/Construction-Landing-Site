@@ -18,7 +18,7 @@ import { buttonStyles } from "../common/Button.jsx";
 import { contactInfo } from "../../data/data.js";
 import FieldWrapper from "../common/FieldWrapper.jsx";
 
-const initialForm = { name: "", email: "", phone: "", message: "" }
+const initialForm = { name: "", email: "", phone: "", message: "" };
 
 export default function Contact() {
   const [form, setForm] = useState(initialForm);
@@ -49,11 +49,10 @@ export default function Contact() {
 
     setStatus("submitting");
     setTimeout(() => {
-      console.log('Form submitted')
-    }, 5000);
-    
-    setForm(initialForm);
-    setStatus("success");
+      console.log("Form submitted");
+      setForm(initialForm);
+      setStatus("success");
+    }, 1500);
   }
 
   function fieldClass(err) {
@@ -79,8 +78,8 @@ export default function Contact() {
         </Reveal>
 
         <Reveal direction="up" delay={100}>
-          <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-5">
-            <div className="rounded-3xl bg-gradient-dark p-8 text-white lg:col-span-2 shadow-2xl flex flex-col justify-between border border-white/10">
+          <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-5 items-stretch">
+            <div className="rounded-3xl bg-gradient-dark p-8 text-white lg:col-span-2 shadow-2xl flex flex-col justify-between border border-white/10 h-full">
               <div>
                 <h3 className="text-2xl font-extrabold">Contact Information</h3>
                 <p className="mt-2 text-xs text-slate-300">
@@ -112,25 +111,25 @@ export default function Contact() {
                 </ul>
               </div>
 
-              <div className="mt-8 rounded-2xl bg-gradient-brand p-5 text-secondary shadow-xl">
+              <div className="mt-8 rounded-2xl bg-gradient-brand p-5 text-white shadow-xl">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider">
                   <ShieldCheck className="h-4 w-4" /> Priority Phone Desk
                 </div>
                 <p className="mt-1 text-lg font-black">+1 (555) 012-3456</p>
-                <p className="mt-0.5 text-xs font-semibold">
+                <p className="mt-0.5 text-xs font-semibold opacity-90">
                   Instant project dispatch line
                 </p>
               </div>
             </div>
 
-            <SpotlightCard className="lg:col-span-3 rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-white/10 dark:bg-secondary-light">
+            <SpotlightCard className="lg:col-span-3 rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-white/10 dark:bg-secondary-light flex flex-col justify-between h-full">
               {status === "success" ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  className="flex h-full min-h-87.5 flex-col items-center justify-center text-center p-6"
+                  className="flex h-full min-h-[350px] flex-col items-center justify-center text-center p-6"
                 >
-                  <span className="grid h-16 w-16 place-items-center rounded-full bg-gradient-brand text-secondary shadow-xl">
+                  <span className="grid h-16 w-16 place-items-center rounded-full bg-gradient-brand text-white shadow-xl">
                     <CheckCircle2 className="h-9 w-9" />
                   </span>
                   <h3 className="mt-6 text-2xl font-black text-ink-dark dark:text-white">
@@ -143,72 +142,78 @@ export default function Contact() {
                   <button
                     type="button"
                     onClick={() => setStatus("idle")}
-                    className="mt-6 rounded-full bg-white/10 px-6 py-2.5 text-xs font-bold text-ink-dark hover:bg-gradient-brand hover:text-secondary dark:text-white transition"
+                    className="mt-6 rounded-full bg-white/10 px-6 py-2.5 text-xs font-bold text-ink-dark hover:bg-gradient-brand hover:text-white dark:text-white transition"
                   >
                     Send Another Inquiry
                   </button>
                 </motion.div>
               ) : (
-                <form onSubmit={handleSubmit} noValidate className="space-y-5">
-                  <div className="grid gap-5 sm:grid-cols-2">
-                    {[
-                      {
-                        icon: User,
-                        error: errors.name,
-                        value: form.name,
-                        placeholder: "Full Name *",
-                        name: "name",
-                        type: "text",
-                      },
-                      {
-                        icon: Mail,
-                        error: errors.email,
-                        value: form.email,
-                        placeholder: "Email Address *",
-                        name: "email",
-                        type: "email",
-                      },
-                    ].map((i) => (
-                      <FieldWrapper icon={i.icon} error={i.error}>
-                        <input
-                          type={i.type}
-                          name={i.name}
-                          value={i.value}
-                          onChange={handleChange}
-                          placeholder={i.placeholder}
-                          aria-invalid={!!i.error}
-                          className={fieldClass(i.error)}
-                        />
-                      </FieldWrapper>
-                    ))}
+                <form
+                  onSubmit={handleSubmit}
+                  noValidate
+                  className="flex flex-col justify-between h-full space-y-6"
+                >
+                  <div className="space-y-5 flex-1 flex flex-col justify-between">
+                    <div className="grid gap-5 sm:grid-cols-2">
+                      {[
+                        {
+                          icon: User,
+                          error: errors.name,
+                          value: form.name,
+                          placeholder: "Full Name *",
+                          name: "name",
+                          type: "text",
+                        },
+                        {
+                          icon: Mail,
+                          error: errors.email,
+                          value: form.email,
+                          placeholder: "Email Address *",
+                          name: "email",
+                          type: "email",
+                        },
+                      ].map((i) => (
+                        <FieldWrapper key={i.name} icon={i.icon} error={i.error}>
+                          <input
+                            type={i.type}
+                            name={i.name}
+                            value={i.value}
+                            onChange={handleChange}
+                            placeholder={i.placeholder}
+                            aria-invalid={!!i.error}
+                            className={fieldClass(i.error)}
+                          />
+                        </FieldWrapper>
+                      ))}
+                    </div>
+
+                    <FieldWrapper icon={Phone} error="">
+                      <input
+                        name="phone"
+                        value={form.phone}
+                        onChange={handleChange}
+                        placeholder="Phone Number (Optional)"
+                        className={fieldClass("")}
+                      />
+                    </FieldWrapper>
+
+                    <FieldWrapper icon={MessageSquare} error={errors.message}>
+                      <textarea
+                        name="message"
+                        value={form.message}
+                        onChange={handleChange}
+                        placeholder="Tell us about your project scope, location, and desired timeline... *"
+                        rows="5"
+                        aria-invalid={!!errors.message}
+                        className={`${fieldClass(errors.message)} resize-none flex-1 min-h-[140px]`}
+                      />
+                    </FieldWrapper>
                   </div>
-
-                  <FieldWrapper icon={Phone} error="">
-                    <input
-                      name="phone"
-                      value={form.phone}
-                      onChange={handleChange}
-                      placeholder="Phone Number (Optional)"
-                      className={fieldClass("")}
-                    />
-                  </FieldWrapper>
-
-                  <FieldWrapper icon={MessageSquare} error={errors.message}>
-                    <textarea
-                      name="message"
-                      value={form.message}
-                      onChange={handleChange}
-                      placeholder="Tell us about your project scope, location, and desired timeline... *"
-                      rows="5"
-                      aria-invalid={!!errors.message}
-                      className={`${fieldClass(errors.message)} resize-none`}
-                    />
-                  </FieldWrapper>
 
                   <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className={`${buttonStyles.primary} inline-flex w-full items-center justify-center gap-2 disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto`}
+                    className={`${buttonStyles.primary} inline-flex w-full items-center justify-center gap-2 py-4 text-white font-bold text-sm shadow-xl disabled:cursor-not-allowed disabled:opacity-70 mt-auto cursor-pointer`}
                   >
                     {status === "submitting" ? (
                       <>

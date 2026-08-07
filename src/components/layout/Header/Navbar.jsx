@@ -13,10 +13,8 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`sticky top-0 z-40 transition-all duration-300 ${
-          scrolled
-            ? "border-b border-white/10 bg-secondary/90 shadow-xl backdrop-blur-md py-3"
-            : "border-b border-transparent bg-secondary/70 backdrop-blur-sm py-4"
+        className={`sticky top-0 z-40 transition-all duration-300 bg-gradient-hero border-b border-white/10 shadow-xl backdrop-blur-md ${
+          scrolled ? "py-3" : "py-4"
         }`}
       >
         <nav className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -28,7 +26,7 @@ export default function Navbar() {
             <motion.span
               whileHover={{ rotate: 12, scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
-              className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-brand text-secondary shadow-lg shadow-primary/20"
+              className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-brand text-white shadow-lg shadow-primary/20"
             >
               <Construction className="h-5 w-5" strokeWidth={2.4} />
             </motion.span>
@@ -47,7 +45,7 @@ export default function Navbar() {
                     onClick={(e) => goTo(e, link.href)}
                     className={`relative z-10 px-3.5 py-1.5 text-xs font-semibold tracking-wide transition duration-200 ${
                       isActive
-                        ? "text-secondary font-bold"
+                        ? "text-white font-bold"
                         : "text-slate-300 hover:text-white"
                     }`}
                   >

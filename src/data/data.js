@@ -22,10 +22,10 @@ export const contacts = [
 ];
 
 export const socials = [
-  { Icon: FaFacebookF, label: "Facebook" },
-  { Icon: FaInstagram, label: "Instagram" },
-  { Icon: FaLinkedinIn, label: "LinkedIn" },
-  { Icon: FaXTwitter, label: "Twitter / X" },
+  { Icon: FaFacebookF, label: "Facebook", href: "https://facebook.com" },
+  { Icon: FaInstagram, label: "Instagram", href: "https://instagram.com" },
+  { Icon: FaLinkedinIn, label: "LinkedIn", href: "https://linkedin.com" },
+  { Icon: FaXTwitter, label: "Twitter / X", href: "https://x.com" },
 ];
 
 export const navLinks = [

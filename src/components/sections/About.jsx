@@ -46,7 +46,7 @@ export default function About() {
             {values.map((v, i) => (
               <Reveal key={v.title} direction="up" delay={i * 100}>
                 <SpotlightCard className="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-white/10 dark:bg-secondary-light">
-                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-brand text-secondary shadow-md transition duration-300">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-brand text-white shadow-md transition duration-300">
                     <v.icon className="h-6 w-6" />
                   </span>
                   <h4 className="mt-4 font-bold text-ink-dark dark:text-white">
@@ -86,7 +86,7 @@ export default function About() {
                   onClick={() => setActiveStep(idx)}
                   className={`group relative flex flex-col items-center rounded-2xl p-4 transition-all duration-300 ${
                     isActive
-                      ? "bg-gradient-brand text-secondary shadow-xl font-bold scale-105"
+                      ? "bg-gradient-brand text-white shadow-xl font-bold scale-105"
                       : "bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white"
                   }`}
                 >
@@ -112,7 +112,7 @@ export default function About() {
                 transition={{ duration: 0.25 }}
                 className="flex items-start gap-4"
               >
-                <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-brand text-secondary font-black">
+                <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-brand text-white font-black">
                   {processSteps[activeStep].step}
                 </div>
                 <div>

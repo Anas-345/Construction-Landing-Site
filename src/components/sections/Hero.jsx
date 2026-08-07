@@ -62,7 +62,7 @@ export default function Hero() {
                 whileHover={{ y: -4, borderColor: "rgba(249, 115, 22, 0.4)" }}
                 className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-md transition duration-300"
               >
-                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gradient-brand text-secondary shadow-md">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gradient-brand text-white shadow-md">
                   <b.icon className="h-5 w-5" />
                 </span>
                 <div>
@@ -96,7 +96,7 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -left-6 -bottom-6 hidden rounded-2xl border border-white/20 bg-gradient-brand px-6 py-4 text-secondary shadow-2xl sm:block"
+            className="absolute -left-6 -bottom-6 hidden rounded-2xl border border-white/20 bg-gradient-brand px-6 py-4 text-white shadow-2xl sm:block"
           >
             <p className="text-3xl font-black leading-none">25+</p>
             <p className="mt-1 text-xs font-bold uppercase tracking-wider">Years of Excellence</p>

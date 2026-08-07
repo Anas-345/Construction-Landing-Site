@@ -17,14 +17,16 @@ export default function SectionHeading({
       )}
       <h2
         className={`mt-3 text-3xl sm:text-4xl font-bold ${
-          light ? "text-white" : "text-ink-dark"
+          light ? "text-white" : "text-ink-dark dark:text-white"
         }`}
       >
         {title}
       </h2>
       {subtitle && (
         <p
-          className={`mt-4 text-base sm:text-lg ${light ? "text-slate-300" : "text-ink"}`}
+          className={`mt-4 text-base sm:text-lg ${
+            light ? "text-slate-300" : "text-ink dark:text-slate-300"
+          }`}
         >
           {subtitle}
         </p>

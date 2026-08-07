@@ -8,7 +8,7 @@ export default function Footer() {
       <Container className="grid gap-10 py-16 sm:py-20 lg:py-24 md:grid-cols-3">
         <div>
           <a href="#home" className="group flex items-center gap-2">
-            <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-brand text-secondary transition group-hover:rotate-6">
+            <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-brand text-white transition group-hover:rotate-6">
               <Construction className="h-5 w-5" strokeWidth={2.4} />
             </span>
             <span className="text-lg font-bold text-white">
@@ -23,9 +23,11 @@ export default function Footer() {
             {socials.map((s) => (
               <a
                 key={s.label}
-                href="#home"
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label={s.label}
-                className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-slate-200 transition hover:bg-gradient-brand hover:text-secondary"
+                className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-slate-200 transition hover:bg-gradient-brand hover:text-white"
               >
                 <s.Icon className="h-4 w-4" />
               </a>
@@ -66,7 +68,7 @@ export default function Footer() {
       <div className="border-t border-white/10 py-5">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs sm:flex-row">
           <p>
-            © {new Date().getFullYear()} BuildRight Construction. All rights
+            &copy; {new Date().getFullYear()} BuildRight Construction. All rights
             reserved.
           </p>
           <p>

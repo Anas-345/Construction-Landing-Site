@@ -65,7 +65,7 @@ export default function Testimonials() {
             onMouseLeave={() => setPaused(false)}
             data-cursor="Drag"
           >
-            <span className="pointer-events-none absolute -top-7 left-1/2 z-20 grid h-14 w-14 -translate-x-1/2 place-items-center rounded-2xl bg-gradient-brand text-secondary shadow-xl shadow-primary/30">
+            <span className="pointer-events-none absolute -top-7 left-1/2 z-20 grid h-14 w-14 -translate-x-1/2 place-items-center rounded-2xl bg-gradient-brand text-white shadow-xl shadow-primary/30">
               <Quote className="h-7 w-7" />
             </span>
 
@@ -107,7 +107,7 @@ export default function Testimonials() {
                   </blockquote>
 
                   <figcaption className="mt-8 flex items-center justify-center gap-4">
-                    <span className="grid h-12 w-12 place-items-center rounded-full bg-gradient-brand text-sm font-black text-secondary shadow-md">
+                    <span className="grid h-12 w-12 place-items-center rounded-full bg-gradient-brand text-sm font-black text-white shadow-md">
                       {testimonials[index].initials}
                     </span>
                     <div className="text-left">
@@ -127,7 +127,7 @@ export default function Testimonials() {
               type="button"
               aria-label="Previous testimonial"
               onClick={() => go(-1)}
-              className="absolute -left-5 top-1/2 z-20 grid h-12 w-12 -translate-y-1/2 place-items-center rounded-full bg-white text-ink-dark shadow-2xl ring-1 ring-slate-200 transition hover:bg-gradient-brand hover:text-secondary dark:bg-secondary dark:text-white dark:ring-white/10 max-sm:hidden"
+              className="absolute -left-5 top-1/2 z-20 grid h-12 w-12 -translate-y-1/2 place-items-center rounded-full bg-white text-ink-dark shadow-2xl ring-1 ring-slate-200 transition hover:bg-gradient-brand hover:text-white dark:bg-secondary dark:text-white dark:ring-white/10 max-sm:hidden"
             >
               <ChevronLeft className="h-6 w-6" />
             </button>
@@ -136,7 +136,7 @@ export default function Testimonials() {
               type="button"
               aria-label="Next testimonial"
               onClick={() => go(1)}
-              className="absolute -right-5 top-1/2 z-20 grid h-12 w-12 -translate-y-1/2 place-items-center rounded-full bg-white text-ink-dark shadow-2xl ring-1 ring-slate-200 transition hover:bg-gradient-brand hover:text-secondary dark:bg-secondary dark:text-white dark:ring-white/10 max-sm:hidden"
+              className="absolute -right-5 top-1/2 z-20 grid h-12 w-12 -translate-y-1/2 place-items-center rounded-full bg-white text-ink-dark shadow-2xl ring-1 ring-slate-200 transition hover:bg-gradient-brand hover:text-white dark:bg-secondary dark:text-white dark:ring-white/10 max-sm:hidden"
             >
               <ChevronRight className="h-6 w-6" />
             </button>

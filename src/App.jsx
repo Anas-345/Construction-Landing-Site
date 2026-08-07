@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import Footer from "./components/layout/Footer.jsx";
 import Navbar from './components/layout/Header/Navbar.jsx'
-import CustomCursor from "./components/common/CustomCursor.jsx";
 import ScrollProgress from "./components/common/ScrollProgress.jsx";
 import Hero from "./components/sections/Hero.jsx";
 import About from "./components/sections/About.jsx";
@@ -32,7 +31,6 @@ export default function App() {
 
   return (
     <>
-      <CustomCursor />
       <ScrollProgress />
       <Navbar />
       <main>

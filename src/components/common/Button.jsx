@@ -2,9 +2,9 @@ import { scrollToHash } from "../../utils/scroll.js";
 
 export const buttonStyles = {
   primary:
-    "inline-flex items-center justify-center rounded-full bg-gradient-brand px-6 py-3 text-center font-semibold text-secondary shadow-[0_8px_20px_-6px_rgba(249,115,22,0.55)] transition duration-200 hover:-translate-y-0.5 hover:opacity-95 hover:shadow-[0_12px_26px_-6px_rgba(249,115,22,0.65)]",
+    "inline-flex items-center justify-center rounded-full bg-gradient-brand px-6 py-3 text-center font-bold text-white shadow-[0_8px_20px_-6px_rgba(249,115,22,0.55)] transition duration-200 hover:-translate-y-0.5 hover:opacity-95 hover:shadow-[0_12px_26px_-6px_rgba(249,115,22,0.65)]",
   outline:
-    "inline-flex items-center justify-center rounded-full border-2 border-primary px-6 py-3 text-center font-semibold text-primary transition duration-200 hover:bg-primary hover:text-secondary",
+    "inline-flex items-center justify-center rounded-full border-2 border-primary px-6 py-3 text-center font-semibold text-primary transition duration-200 hover:bg-primary hover:text-white",
   "outline-light":
     "inline-flex items-center justify-center rounded-full border-2 border-white/70 px-6 py-3 text-center font-semibold text-white transition duration-200 hover:bg-white hover:text-secondary",
 };

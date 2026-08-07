@@ -8,37 +8,37 @@ export default function CTA() {
   return (
     <section
       id="cta"
-      className="relative overflow-hidden bg-gradient-brand text-secondary py-16 sm:py-20 lg:py-28"
+      className="relative overflow-hidden bg-gradient-brand text-white py-16 sm:py-20 lg:py-28"
     >
       <motion.div
-        animate={{ scale: [1, 1.2, 1], opacity: [0.3, 0.6, 0.3] }}
+        animate={{ scale: [1, 1.2, 1], opacity: [0.2, 0.4, 0.2] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        className="pointer-events-none absolute left-1/2 top-1/2 h-125 w-125 -translate-x-1/2 -translate-y-1/2 rounded-full border border-secondary/20"
+        className="pointer-events-none absolute left-1/2 top-1/2 h-125 w-125 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/20"
       />
       <motion.div
-        animate={{ scale: [1.2, 1, 1.2], opacity: [0.2, 0.5, 0.2] }}
+        animate={{ scale: [1.2, 1, 1.2], opacity: [0.1, 0.3, 0.1] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-        className="pointer-events-none absolute left-1/2 top-1/2 h-175 w-175 -translate-x-1/2 -translate-y-1/2 rounded-full border border-secondary/15"
+        className="pointer-events-none absolute left-1/2 top-1/2 h-175 w-175 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/15"
       />
 
       <Container className="relative z-10 text-center">
         <Reveal direction="zoom">
           <motion.span
             whileHover={{ scale: 1.1, rotate: 12 }}
-            className="mx-auto grid h-20 w-20 place-items-center rounded-3xl bg-secondary text-primary shadow-2xl shadow-secondary/40 ring-4 ring-white/20"
+            className="mx-auto grid h-20 w-20 place-items-center rounded-3xl bg-secondary text-primary shadow-2xl ring-4 ring-white/30"
           >
             <PhoneCall className="h-9 w-9 animate-pulse" />
           </motion.span>
 
-          <span className="mt-6 inline-flex items-center gap-1.5 rounded-full bg-secondary/10 px-4 py-1 text-xs font-black uppercase tracking-wider text-secondary">
-            <Sparkles className="h-3.5 w-3.5" /> Fast Consultation
+          <span className="mt-6 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-4 py-1 text-xs font-black uppercase tracking-wider text-white backdrop-blur-md">
+            <Sparkles className="h-3.5 w-3.5 text-white" /> Fast Consultation
           </span>
 
-          <h2 className="mt-4 text-3xl font-black text-secondary sm:text-4xl lg:text-5xl tracking-tight max-w-2xl mx-auto">
+          <h2 className="mt-4 text-3xl font-black text-white sm:text-4xl lg:text-5xl tracking-tight max-w-2xl mx-auto drop-shadow-sm">
             Ready to Start Your Next Milestone Project?
           </h2>
 
-          <p className="mx-auto mt-4 max-w-xl text-base font-medium text-secondary/90 leading-relaxed">
+          <p className="mx-auto mt-4 max-w-xl text-base font-medium text-slate-100 leading-relaxed">
             Get a free, no-obligation quote and architectural estimate within 24
             hours. Our senior estimators will walk you through costs, permits,
             and timelines.

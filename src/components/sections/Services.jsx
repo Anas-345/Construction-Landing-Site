@@ -30,7 +30,7 @@ export default function Services() {
               >
                 <motion.span
                   whileHover={{ rotate: 8, scale: 1.1 }}
-                  className="relative grid h-14 w-14 place-items-center rounded-2xl bg-gradient-brand text-secondary shadow-lg shadow-primary/20 transition-transform duration-300"
+                  className="relative grid h-14 w-14 place-items-center rounded-2xl bg-gradient-brand text-white shadow-lg shadow-primary/20 transition-transform duration-300"
                 >
                   <service.icon
                     className="h-7 w-7"
